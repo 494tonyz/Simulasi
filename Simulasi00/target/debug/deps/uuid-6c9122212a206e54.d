@@ -1,0 +1,13 @@
+D:\Lab_Password\Simulasi\Simulasi00\target\debug\deps\uuid-6c9122212a206e54.d: C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\lib.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\macros.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\builder.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\error.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\non_nil.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\parser.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\fmt.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\timestamp.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external.rs
+
+D:\Lab_Password\Simulasi\Simulasi00\target\debug\deps\libuuid-6c9122212a206e54.rmeta: C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\lib.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\macros.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\builder.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\error.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\non_nil.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\parser.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\fmt.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\timestamp.rs C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external.rs
+
+C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\lib.rs:
+C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\macros.rs:
+C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\builder.rs:
+C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\error.rs:
+C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\non_nil.rs:
+C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\parser.rs:
+C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\fmt.rs:
+C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\timestamp.rs:
+C:\Users\Karina\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external.rs:
